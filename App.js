@@ -1,11 +1,15 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import Calculadora from './components/Calculadora';
+import Masa from './components/Masa';
+import Menu from './components/Menu';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+
+   <Menu></Menu>
+
     </View>
   );
 }
